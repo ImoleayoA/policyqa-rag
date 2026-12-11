@@ -131,8 +131,8 @@ The script calls the running HTTP service for all 15 supplied questions and writ
 
 Manual review of the attached local Ollama run against the supplied policies (`results.csv` / `results_review.json`):
 
-- Correct answers: **5** (Q2, Q3, Q5, Q8, Q9)
+- Correct answers: **7** (Q2, Q3, Q5, Q7, Q8, Q9, Q10)
 - Correct refusals: **3** (Q13, Q14, Q15)
-- Failures: **7** (6 partially correct: Q1, Q4, Q7, Q10, Q11, Q12; 1 wrong refusal: Q6)
+- Failures: **5** (4 partially correct: Q1, Q4, Q11, Q12; 1 wrong refusal: Q6)
 
 Per-question explanations are in `results.csv`. The optional evaluation write-up is in `EVALUATION_WRITEUP.md`.

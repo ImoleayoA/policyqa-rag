@@ -2,10 +2,11 @@
   {
     "id": "1",
     "question": "How many days of annual leave do I get after my probation ends?",
+    "http_status": 200,
     "api_response": {
       "question": "How many days of annual leave do I get after my probation ends?",
       "answered": true,
-      "answer": "After your probation ends, you are entitled to 20 working days of paid annual leave per calendar year.",
+      "answer": "After your probation ends, you receive 20 working days of paid annual leave per calendar year.",
       "citations": [
         {
           "doc_id": "01_annual_leave_policy",
@@ -18,10 +19,11 @@
   {
     "id": "2",
     "question": "How many unused leave days can I carry over into next year, and when do I have to use them?",
+    "http_status": 200,
     "api_response": {
       "question": "How many unused leave days can I carry over into next year, and when do I have to use them?",
       "answered": true,
-      "answer": "According to the policy, up to 5 unused days of annual leave may be carried over into the next calendar year. Carried-over days must be used by 31 March; any carried-over days not used by then are lost. There is no mention of sick leave in relation to carry-over days, as the policy excerpt provided is specifically for annual leave.",
+      "answer": "According to the policy, up to 5 unused days of annual leave may be carried over into the next calendar year. Carried-over days must be used by 31 March; any carried-over days not used by then are lost. There is no mention of sick leave in relation to carry-over or usage deadlines.",
       "citations": [
         {
           "doc_id": "01_annual_leave_policy",
@@ -39,6 +41,7 @@
   {
     "id": "3",
     "question": "When do I need a medical certificate for sick leave?",
+    "http_status": 200,
     "api_response": {
       "question": "When do I need a medical certificate for sick leave?",
       "answered": true,
@@ -55,6 +58,7 @@
   {
     "id": "4",
     "question": "Which days am I expected to be in the office?",
+    "http_status": 200,
     "api_response": {
       "question": "Which days am I expected to be in the office?",
       "answered": true,
@@ -71,6 +75,7 @@
   {
     "id": "5",
     "question": "How far in advance do I need to request an international trip?",
+    "http_status": 200,
     "api_response": {
       "question": "How far in advance do I need to request an international trip?",
       "answered": true,
@@ -87,6 +92,7 @@
   {
     "id": "6",
     "question": "What is the deadline for submitting an expense claim?",
+    "http_status": 200,
     "api_response": {
       "question": "What is the deadline for submitting an expense claim?",
       "answered": false,
@@ -97,10 +103,11 @@
   {
     "id": "7",
     "question": "I lost my work laptop. What should I do?",
+    "http_status": 200,
     "api_response": {
       "question": "I lost my work laptop. What should I do?",
       "answered": true,
-      "answer": "If you lost your work laptop, you should report it to IT Support within 24 hours. IT will remotely lock and wipe the device. Additionally, you must also report the theft to the police and share the report reference with IT.",
+      "answer": "Report a lost or stolen device to IT Support (it-support@kestrelnova.example) within 24 hours. IT will remotely lock and wipe the device. Theft must also be reported to the police, and the report reference shared with IT.",
       "citations": [
         {
           "doc_id": "06_it_equipment_and_security_policy",
@@ -113,6 +120,7 @@
   {
     "id": "8",
     "question": "What is my yearly budget for training and courses?",
+    "http_status": 200,
     "api_response": {
       "question": "What is my yearly budget for training and courses?",
       "answered": true,
@@ -129,10 +137,11 @@
   {
     "id": "9",
     "question": "How much paternity leave do I get?",
+    "http_status": 200,
     "api_response": {
       "question": "How much paternity leave do I get?",
       "answered": true,
-      "answer": "You receive 10 working days of paternity leave at full pay. It must be taken within 3 months of the child's birth or adoption and may be taken in up to two blocks.",
+      "answer": "You get 10 working days of paternity leave at full pay.",
       "citations": [
         {
           "doc_id": "08_parental_leave_policy",
@@ -145,15 +154,21 @@
   {
     "id": "10",
     "question": "A supplier sent me a gift worth NGN 25,000. Can I keep it?",
+    "http_status": 200,
     "api_response": {
       "question": "A supplier sent me a gift worth NGN 25,000. Can I keep it?",
       "answered": true,
-      "answer": "You are not allowed to keep the gift as it exceeds the threshold of NGN 15,000 and must be declared to Compliance within 5 working days. Compliance will then decide whether to keep, return, or donate the gift.",
+      "answer": "Based on the policy, gifts with a value of up to NGN 15,000 may be accepted without declaration. Since the gift you received is worth NGN 25,000, you must declare it to Compliance within 5 working days. Compliance will then decide whether the gift may be kept, returned, or donated.",
       "citations": [
         {
           "doc_id": "09_code_of_conduct_gifts_policy",
           "section": "2",
           "quote": "- Gifts above NGN 15,000 must be **declared to Compliance within 5 working days** (compliance@kestrelnova.example). Compliance decides whether the gift may be kept, returned or donated."
+        },
+        {
+          "doc_id": "09_code_of_conduct_gifts_policy",
+          "section": "2",
+          "quote": "- Gifts with a value of up to **NGN 15,000** may be accepted without declaration."
         }
       ]
     }
@@ -161,10 +176,11 @@
   {
     "id": "11",
     "question": "I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",
+    "http_status": 200,
     "api_response": {
       "question": "I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",
       "answered": true,
-      "answer": "The limit for a domestic hotel stay is NGN 80,000 per night. Your stay at NGN 70,000 per night is within the limit. However, your claim needs to be approved by the Travel Desk as it exceeds the daily limit of NGN 30,000 for domestic travel. Please ensure all approvals are in place before submitting your claim.",
+      "answer": "Based on the policy, the maximum cost for a domestic hotel stay is NGN 80,000 per night. Since your stay cost NGN 70,000, it is within the limit. However, the policy does not specify who needs to approve your claim for this expense. Please consult your supervisor or the relevant department for approval.",
       "citations": [
         {
           "doc_id": "04_business_travel_policy",
@@ -177,10 +193,11 @@
   {
     "id": "12",
     "question": "The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",
+    "http_status": 200,
     "api_response": {
       "question": "The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",
       "answered": true,
-      "answer": "If you resigned 8 months after completing your certification, you would owe the company 50% of the certification cost, which is NGN 150,000. Your unused annual leave, if any, would be paid out at your basic daily rate in the final salary. Any leave taken in excess of the accrued amount would be deducted from your final salary.",
+      "answer": "If you resigned 8 months after finishing your certification, you would owe the company 50% of the cost, which is NGN 150,000. Your unused annual leave, if any, would be paid out at your basic daily rate in the final salary. Any leave taken in excess of the accrued amount would be deducted from your final salary.",
       "citations": [
         {
           "doc_id": "07_learning_and_development_policy",
@@ -198,6 +215,7 @@
   {
     "id": "13",
     "question": "What percentage of my salary does the company contribute to my pension?",
+    "http_status": 200,
     "api_response": {
       "question": "What percentage of my salary does the company contribute to my pension?",
       "answered": false,
@@ -208,6 +226,7 @@
   {
     "id": "14",
     "question": "Can I bring my dog to the office?",
+    "http_status": 200,
     "api_response": {
       "question": "Can I bring my dog to the office?",
       "answered": false,
@@ -218,6 +237,7 @@
   {
     "id": "15",
     "question": "What is the vesting schedule for employee stock options?",
+    "http_status": 200,
     "api_response": {
       "question": "What is the vesting schedule for employee stock options?",
       "answered": false,
